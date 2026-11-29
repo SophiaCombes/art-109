@@ -1,6 +1,13 @@
+header {
+    text-align: center;
+}
+
+
+
+
 .page-container {
     display: grid;
-    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-columns: auto auto auto;
     background-color: rgb(205, 230, 255);
     padding: 10px;
 }
@@ -14,3 +21,11 @@
     place-items: center;
 }
 
+.page-container h2 {
+    font-size: 2rem;
+}
+
+.map-container img {
+    width: 100%;
+    height: auto;
+}
