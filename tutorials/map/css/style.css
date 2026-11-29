@@ -1,0 +1,88 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    text-align: center;
+}
+
+.map-section {
+    width: min(100% - 2rem, 1100px);
+    margin: 0 auto 2rem;
+}
+
+.map-key {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.map-key a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+.map-container {
+    position: relative;
+    width: min(100%, 550px);
+    margin: 0 auto;
+}
+
+.map-container img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.map-container .map-overlay {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 200ms ease;
+}
+
+.map-container .map-overlay.is-visible {
+    opacity: 1;
+}
+
+.map-key a {
+    position: absolute;
+    padding: clamp(0.2rem, 1vw, 0.35rem) clamp(0.3rem, 1.5vw, 0.55rem);
+    transform: translate(-50%, -50%);
+    border-radius: 0.25rem;
+    background: rgba(255, 255, 255, 0.9);
+    color: #111;
+    font-size: clamp(0.65rem, 2.5vw, 1rem);
+    font-weight: bold;
+    pointer-events: auto;
+    white-space: nowrap;
+}
+
+.map-key a[data-map-highlight="redc"] {
+    left: 45%;
+    top: 20%;
+}
+
+.map-key a[data-map-highlight="bluec"] {
+    left: 15%;
+    top: 40%;
+}
+
+.map-key a[data-map-highlight="yellowc"] {
+    left: 50%;
+    top: 66.667%;
+}
+
+.map-key a[data-map-highlight="purplec"] {
+    left: 40%;
+    top: 87.5%;
+}
+
