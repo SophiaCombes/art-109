@@ -14,14 +14,3 @@
     place-items: center;
 }
 
-.crop-container {
-    width: 20rem;
-    height: 20rem;
-    overflow: hidden;
-}
-
-.crop-container img {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-}
