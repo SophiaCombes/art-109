@@ -46,7 +46,7 @@ header {
     height: 100%;
     opacity: 0;
     pointer-events: none;
-    transition: opacity 200ms ease;
+    transition: opacity 1500ms ease;
 }
 
 .map-container .map-overlay.is-visible {
