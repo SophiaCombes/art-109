@@ -1,5 +1,18 @@
+Body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #383b40;
+    margin: 0;
+    padding: 0;
+}
+
 header {
     text-align: center;
+    background-color: #f4e9d7;
+    padding: 0.2rem 1rem;
+    margin: 1rem 30rem 1rem;
+    border-radius: 1rem;
+    outline: 0.5rem solid #383b40;
+    outline-offset: -0.7rem;
 }
 
 nav {
@@ -33,21 +46,25 @@ nav a:hover {
 .page-container {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    background-color: rgb(205, 230, 255);
     padding: 10px;
 }
 
-.page-container > * {
+.page-container>* {
     min-width: 0;
 }
 
 .page-container div {
-    background-color: #f1f1f1;
-    border: 1px solid black;
+    background-color: #f4e9d7;
+    border: 0.5rem solid #383b40;
+    border-radius: 2rem;
     padding: 10px;
     font-size: 30px;
     text-align: center;
     place-items: center;
+}
+
+.page-container img {
+    border-radius: 1rem;
 }
 
 .page-container h2 {

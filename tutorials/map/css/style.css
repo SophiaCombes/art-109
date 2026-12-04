@@ -5,10 +5,23 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
+    background-color: #2b302f;
 }
 
 header {
     text-align: center;
+    background-color: #cbc1b8;
+    padding: 1rem;
+    margin: 1rem 5rem 1rem;
+    color: #505654;
+    outline: 0.5rem solid #2b302f;
+    outline-offset: -0.7rem;
+    border-radius: 1rem;
+}
+
+header h2 {
+    margin: 0;
+    color: #9f3c18;
 }
 
 .map-section {
@@ -32,12 +45,16 @@ header {
     position: relative;
     width: min(100%, 550px);
     margin: 0 auto;
+    border: 0.2rem solid #cbc1b8;
+    border-radius: 1rem;
 }
 
 .map-container img {
     display: block;
     width: 100%;
     height: auto;
+    border: 0.5rem solid #2b302f;
+    border-radius: 1rem;
 }
 
 .map-container .map-overlay {
@@ -84,5 +101,34 @@ header {
 .map-key a[data-map-highlight="purplec"] {
     left: 40%;
     top: 87.5%;
+}
+
+
+
+
+
+/* -------------------------------------------------COURTS------------------------------------------------- */
+
+.court-section {
+    width: min(100% - 2rem, 1100px);
+    margin: 1rem auto 2rem;
+    background-color: #cbc1b8;
+    text-align: center;
+    padding: 1rem;
+    border-radius: 1rem;
+    outline: 0.5rem solid #2b302f;
+    outline-offset: -0.7rem;
+}
+
+.court-section h2 {
+    margin: 1rem 0;
+    color: #505654;
+    font-size: 2rem;
+}
+
+.court-section p {
+    margin-bottom: 1rem;
+    color: #9f3c18;
+    font-size: 1.2rem;
 }
 
